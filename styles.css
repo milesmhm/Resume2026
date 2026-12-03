@@ -1,0 +1,80 @@
+body {
+    text-align: center;
+    background-image: url(background.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+header h1 {
+    margin-top: -90px;
+    text-align: center;
+    font-size: 4em; font-family: 'Times New Roman', Times, serif;font-style: italic;
+}
+
+.line {
+    width:70%;
+    margin: 1rem auto;
+}
+
+header {
+    position: relative;
+    bottom: 80px;
+}
+
+.about-me {
+    max-width: 600px;
+    display: inline-block;
+    text-align:left;
+    font-size: 1.5em;
+    position: relative;
+    bottom: 90px;
+   
+}
+
+main h2 {
+    font-size: 2em;
+    font-family: 'Times New Roman', Times, serif;font-style: italic;
+    position: relative;
+    bottom: 120px;
+}
+
+.education {
+    position: relative;
+    bottom: 130px;
+    font-size: 1.2em;
+    
+}
+
+main a {
+    color: black;
+    
+}
+
+.links, .links a {
+    display: flex;
+    justify-content: center;
+    gap: 1%;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+main hr {
+    position: relative;
+    bottom: 110px;
+}
+
+.links {
+    position: relative;
+    bottom: 100px;
+}
+
+.links a:hover {
+    color: white;
+    font-weight: bolder;
+}
+
+footer p {
+    position: relative;
+    top: 50px;
+}
